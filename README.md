@@ -4,6 +4,25 @@
 
 ---
 
+## 界面预览
+
+> 以下截图使用**纯本地模拟数据**生成，不包含任何真实对话记录或个人信息。
+
+<table>
+  <tr>
+    <th align="center">总览（今日 · USD）</th>
+    <th align="center">近 7 天 & 会话展开（CNY）</th>
+    <th align="center">逐次请求明细</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/overview-today.png" alt="总览 - 今日（USD）" width="260" /></td>
+    <td align="center"><img src="assets/screenshots/overview-7d-expanded.png" alt="总览 - 近 7 天与会话展开（CNY）" width="260" /></td>
+    <td align="center"><img src="assets/screenshots/requests-detail.png" alt="逐次请求明细" width="260" /></td>
+  </tr>
+</table>
+
+---
+
 ## 功能亮点
 
 - **零依赖开箱即用**：后端仅使用 Python 3 标准库（`http.server` + `sqlite3`），前端纯原生 HTML / CSS / JS 与内联 SVG，clone 后无需 `pip install` 或 `npm install`。
@@ -36,7 +55,8 @@
 antigravity-token-monitor/
 ├── plugin.json                     # Antigravity 插件清单
 ├── assets/
-│   └── logo.svg                    # 插件本地矢量图标
+│   ├── logo.svg                    # 插件本地矢量图标
+│   └── screenshots/                # 使用模拟数据生成的界面预览截图
 ├── sidecars/
 │   └── token_monitor/
 │       ├── sidecar.json            # Sidecar 进程与 AUX_PANE 界面注册配置
