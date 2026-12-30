@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-token-monitor",
+  "displayName": "Antigravity Token Monitor",
+  "description": "纯本地只读 Antigravity Token 消耗、速度、耗时与费用估算侧边栏看板，零外网请求、零凭证接触、只读不锁库。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}
